@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<title>Nyhedsside</title>
+<link rel="icon" href="img/application.png" type="image/x-icon">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <title>Nyhedsside</title>
+
+<div class="header">
+    Nyhedsside
+</div>
+
+<div class="breaking-news">
+    BREAKING NEWS:
+</div>
+
+<div class="navbar">
+    <a href="index.html">Forside</a>
+    <a href="artikel.html">Artikel</a>
+    <a href="video.html">Video</a>
+
+    <div class="dropdown">
+        <button onclick="toggleMenu()"
+        <div id="dropdown" class="dropdown-content">
+            <a href="#">Nyheder</a>
+            <a href="#">Video</a>
+        </div>
+    </div>
+</div>
+
+<div class="main-grid">
+    <div class="featured">
+        <h2>Nyhedsartikel</h2>
+        <a href="artikel.html" class="read-more">Læs mere</a>
+    </div>
+
+    <div class="video-preview">
+        <h2>Video</h2>
+        <iframe width="100%" height="250" src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+        <a href="video.html" class="read-more">Se oplægget</a>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
